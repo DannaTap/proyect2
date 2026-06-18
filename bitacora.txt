@@ -1,0 +1,78 @@
+- - - THE CURE - GAME ARCHIVE - - -
+
+[EVENT] Game started
+[EVENT] Ani completed mission
+[EVENT] Ani completed mission
+[EVENT] Ani completed mission
+[EVENT] Level 1 completed
+[EVENT] Level completed
+[EVENT] Traveled
+[EVENT] Traveled
+[EVENT] Traveled
+[EVENT] Level 2 completed
+[EVENT] Level completed
+[EVENT] Kev searched book
+[EVENT] Kev searched book
+[EVENT] Kev searched book
+[EVENT] Kev searched book
+[EVENT] Kev searched book
+[EVENT] Kev searched book
+[EVENT] Ani studied book 
+[EVENT] Ani studied book 
+[EVENT] Ani studied book 
+[EVENT] Ani studied book 
+[EVENT] Ani studied book 
+[EVENT] Ani studied book 
+[EVENT] Level 3 completed
+[EVENT] Level completed
+[EVENT] Completed: Find the map
+[EVENT] Completed: Copy the directions
+[EVENT] Completed: Prepare for journey
+[EVENT] Level 4 completed
+[EVENT] Level completed
+[EVENT] Found Elder Rowan
+[EVENT] Learned about the illness
+[EVENT] Level 5 completed
+[EVENT] Level completed
+[EVENT] Silver Leaf collected
+[EVENT] Silver Leaf collected
+[EVENT] Silver Leaf collected
+[EVENT] Silver Leaf collected
+[EVENT] Silver Leaf collected
+[EVENT] Level 6 completed
+[EVENT] Level completed
+[EVENT] Seeds 5/5 collected
+[EVENT] Seeds 5/5 collected
+[EVENT] Seeds 5/5 collected
+[EVENT] Seeds 5/5 collected
+[EVENT] Seeds 5/5 collected
+[EVENT] Level 7 completed
+[EVENT] Level completed
+[EVENT] Oil bottle collected
+[EVENT] Oil bottle collected
+[EVENT] Oil bottle collected
+[EVENT] Oil bottle collected
+[EVENT] Oil bottle collected
+[EVENT] Kev attacked 
+[EVENT] Stranger attacked
+[EVENT] Kev attacked 
+[EVENT] Stranger attacked
+[EVENT] Kev attacked 
+[EVENT] Stranger attacked
+[EVENT] Kev attacked 
+[EVENT] Stranger defeated!
+[EVENT] Level 8 completed
+[EVENT] Level completed
+[EVENT] Found Stone of Dawn
+[EVENT] Found Golden Mushroom
+[EVENT] Level 9 completed
+[EVENT] Level completed
+[EVENT] Ingredient added
+[EVENT] Ingredient added
+[EVENT] Ingredient added
+[EVENT] Ingredient added
+[EVENT] Ingredient added
+[EVENT] Ani drank the cure!!
+[EVENT] Level 10 completed - GAME COMPLETED!
+[EVENT] Level completed
+[EVENT] CURE FOUND! Ani is cured!

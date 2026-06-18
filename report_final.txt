@@ -1,0 +1,17 @@
+ - - - -  THE CURE - FINAL REPORT - - - -
+
+Ani:
+  Health: 80/80
+  Illness: 40
+  Knowledge: 60
+
+Kev:
+  Health: 90/120
+  Sword Repaired: No
+  Morale: 100
+
+Cure Found: YES
+
+ENDING: Ani was cured!
+She and Kev promised to travel the world
+searching for others suffering from the illness.

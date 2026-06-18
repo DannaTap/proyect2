@@ -1,0 +1,39 @@
+1
+Preparing the Journey
+Complete tasks before leaving
+
+2
+The Long Road
+Travel to the Ancient Library
+
+3
+The Ancient Library
+Search and study books
+
+4
+The Hidden Clue
+Find Elder Rowan's location
+
+5
+The Forgotten Village
+Meet Elder Rowan
+
+6
+Forest of Mist
+Obtain the Silver Leaf
+
+7
+Crystal Lake
+Obtain seeds from a flower
+
+8
+Fire Mountain
+Obtain Gold sunflower oil
+
+9
+Ancient Ruins
+Find final ingredients
+
+10
+The Cure
+Create the antidote
